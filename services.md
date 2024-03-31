@@ -17,25 +17,21 @@ The `filter` function is responsible for retrieving projects from the database b
 
 # Notification Handler (notification.js)
 
-The `notification` function manages the retrieval of collaboration requests based on user roles, delivering customized responses accordingly.
+The `notification` function manages the retrieval of collaboration requests based on user roles (Organizer , Admin ,crafter).
 
-## Functionality
-- Retrieves collaboration requests based on user roles (organizer or others).
-- Constructs SQL queries dynamically to fetch pending collaboration requests.
-- Returns JSON responses containing the requested notifications or appropriate error messages.
-- Handles role verification and error handling to ensure proper functionality and response delivery.
-
-## Role-based Access
-- **Organizer**: Retrieves pending collaboration requests** associated with projects managed by the organizer**.
-- **Admin**: Retrieves **all pending collaboration** requests .
-
+## Functionality Role-based Access
+* ** Admin ** : show any request from crafter to join project 
+* ** Organizer ** : show any request from crafter to join his project only
+* ** Crafter ** :
+*  Project Status: Displays the status (accepted or rejected) of projects the crafter has requested to join.
+* Tasks Information: Provides details about tasks added by the organizer to the projects the crafter has joined.
 ## Response
 - If there are pending collaboration requests, the function returns a JSON object containing the notifications.
 - If there are no pending requests, it returns a JSON object with a message indicating no pending requests.
 - If the user is unauthorized (e.g., a crafter), it returns a JSON object with an error message indicating lack of access.
 
-# Status Selection Handler (chooseStatus.js)
 
+# Status Selection Handler (chooseStatus.js)
 The `chooseStatus` function manages the selection of collaboration request statuses, updating the database accordingly based on user roles and provided parameters.
 
 ## Functionality
