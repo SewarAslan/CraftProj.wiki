@@ -3,7 +3,7 @@
 # Project Management System Wiki
 
 ## Introduction
-Welcome to the Project Management System Wiki! This documentation provides an overview of the project management system built using Node.js and Express.js. The system facilitates various project management tasks such as adding, updating, and deleting projects, changing project statuses, and retrieving project details.
+Welcome to the Project Management System Wiki! This documentation provides an overview of the project management system built using Node.js and Express.js. The system facilitates various project management tasks such as adding, updating, and deleting projects, changing project statuses, and retrieving project details .
 
 ## Project Routes Overview
 The project routes include the following endpoints:
@@ -35,8 +35,6 @@ The routes utilize the following middleware:
 ## Project Controller Overview
 The project controller (`project.controller.js`) contains functions for managing projects, including adding, updating, deleting, and changing project statuses, (`project.js`)  contain end point for each functionality
 
-## Usage
-The project management system provides RESTful API endpoints for managing projects. Each endpoint requires authentication using JWT.
 
 ## Libraries Used
 The project management system utilizes the following libraries:
@@ -46,7 +44,5 @@ The project management system utilizes the following libraries:
 - Path: Module for working with file and directory paths.
 - Joi: Data validation library for JavaScript.
 
-## Conclusion
-The Project Management System offers a comprehensive set of API endpoints for efficient project management. Refer to this documentation for detailed usage instructions.
 
 ---
