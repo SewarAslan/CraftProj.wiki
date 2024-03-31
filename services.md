@@ -118,3 +118,23 @@ This controller provides functionalities for sending recovery codes via email an
 - **generateRandomString Function**: Generates a random string of characters used as the recovery code.
 
 
+# Job Information Endpoint (jobs.js)
+This endpoint facilitates the storage and retrieval of job information, enhancing the functionality of the application by providing a platform for managing job postings.
+
+## Functionality
+
+- **save-info Endpoint**: Handles POST requests to save job information to the database.
+  - Validates the presence of required fields in the request body (`company_name`, `job_title`, `description`, `skillsneeded`, `company_email`).
+  - Inserts the job information into the database table named `jobs`.
+  - Returns a success message if the information is saved successfully.
+
+- **get-info Endpoint**: Handles GET requests to retrieve job information from the database.
+  - Executes a SELECT query to fetch all job information from the `jobs` table.
+  - Returns the fetched job information as a JSON response.
+
+
+## Dependencies
+
+- **express**: Framework for building web applications in Node.js.
+- **connection**: Connection to the database used to execute SQL queries.
+
