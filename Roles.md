@@ -29,5 +29,22 @@ Contain Routes for each function
 * Ensures only admins can create events.
 * Handles database interactions and provides informative responses.
 
-#  **Crafter**
 #  **Organizer**
+## (Organizer.js)
+Contain Routes for each function
+## (organizer.controller.js)
+
+### `joinevent` Function:
+* Ensures only organizers can access this function.
+* Allows organizers to join events associated with their finished projects.
+* Verifies request body and project ownership.
+
+### `addtasks`
+*  Enables organizers to add tasks to their projects.
+*  Validates project ownership before adding tasks and Inserts tasks if they don't already exist in the database.
+
+### ` showTask `
+* Displays tasks associated with projects organized by the user.
+* Fetches projects associated with the organizer and Retrieves tasks corresponding to each project.
+
+#  **Crafter**
