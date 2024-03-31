@@ -1,6 +1,4 @@
 # Project Filter
-
-## Overview
 The `filter` function is responsible for retrieving projects from the database based on specified filter criteria. These criteria include skills, materials, size, and level.
 
 ## Request Parameters
