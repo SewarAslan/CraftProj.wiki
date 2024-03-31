@@ -53,4 +53,42 @@ The `chooseStatus` function manages the selection of collaboration request statu
 - **Crafter**: Unauthorized to access this functionality, receives a 401 status with an error message.
 - **Organizer and others**: Permitted to update collaboration request statuses.
 
+# Password Reset Endpoint (password.js)
+
+The `password.js` file defines an Express route for resetting user passwords. It provides functionality to handle POST requests to reset a user's password based on their email address.
+
+## Functionality
+- Parses JSON request bodies to extract email and new password.
+- Validates the new password to ensure it contains both letters and numbers.
+- Calls the `updateUserPasswordByEmail` function from `passwordcontroller.js` to update the user's password in the database.
+- Returns appropriate HTTP status codes and messages based on the outcome of the password update operation.
+
+
+## Request Parameters
+- **email**: Email address of the user requesting the password reset.
+- **newPassword**: New password to set for the user's account.
+
+## Validation
+- Validates that the new password contains both letters and numbers.
+
+# Password Controller (passwordcontroller.js)
+
+The `passwordcontroller.js` file contains the `updateUserPasswordByEmail` function responsible for updating a user's password in the database.
+
+## Functionality
+- Updates the password for a user identified by their email address in the database.
+
+## Function
+- **updateUserPasswordByEmail**: Updates the user's password in the database based on their email address.
+
+## Request Parameters
+- **email**: Email address of the user whose password needs to be updated.
+- **newPassword**: New password to set for the user's account.
+
+## Database Interaction
+- Executes an SQL query to update the user's password in the `users` table of the database.
+
+## Error Handling
+- Logs errors encountered during the password update process.
+- Passes any encountered errors to the callback function.
 
