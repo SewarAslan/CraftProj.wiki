@@ -118,7 +118,7 @@ This controller provides functionalities for sending recovery codes via email an
 - **generateRandomString Function**: Generates a random string of characters used as the recovery code.
 
 
-# Job Information Endpoint (jobs.js)
+# Job Information Endpoint (companies.js)
 This endpoint facilitates the storage and retrieval of job information, enhancing the functionality of the application by providing a platform for managing job postings.
 
 ## Functionality
