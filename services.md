@@ -85,7 +85,36 @@ The `passwordcontroller.js` file contains the `updateUserPasswordByEmail` functi
 - **email**: Email address of the user whose password needs to be updated.
 - **newPassword**: New password to set for the user's account.
 
-## Database Interaction
-- Executes an SQL query to update the user's password in the `users` table of the database.
+# Email Sender Endpoint (email.js)
+
+The `email.js` file defines an Express application with endpoints for sending emails and comparing verification codes.
+
+## Functionality
+
+- **send-email Endpoint**: Handles POST requests to send emails containing password recovery codes to the specified email address.
+  - Utilizes the `sendMail` function from `emailcontroller.js` to send the email.
+  - Generates a random code using the `generateRandomString` function.
+  - Sends an email containing the generated code to the provided email address.
+  - Returns a success message if the email is sent successfully.
+
+- **compare-codes Endpoint**: Handles POST requests to compare provided verification codes with the code sent via email.
+  - Compares the provided code with the code stored in the server.
+  - Returns a success message if the codes match, or a failure message if they do not.
+
+
+
+
+# Email Controller (emailcontroller.js)
+This controller provides functionalities for sending recovery codes via email and comparing them for verification purposes, enhancing the security and usability of the password recovery process.
+
+## Functionality
+
+- **sendMaill Function**: Sends an email containing a randomly generated recovery code to the specified email address using Nodemailer.
+- **compareCodes Function**: Compares the verification code sent via email with the code provided by the user.
+
+## Dependencies
+
+- **nodemailer**: Used to send emails.
+- **generateRandomString Function**: Generates a random string of characters used as the recovery code.
 
 
