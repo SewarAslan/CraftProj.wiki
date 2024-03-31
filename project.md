@@ -29,7 +29,6 @@ The project routes include the following endpoints:
 
 
 ## Middleware Used
-The routes utilize the following middleware:
 - **authenticateJWT**: Middleware function for authenticating JSON Web Tokens (JWT). Imported from the `middleware.js` file.
 -  **authentication** : **admin** can manage any project  , **organizer** manage a project he organize it 
 ## Project Controller Overview
