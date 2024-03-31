@@ -20,11 +20,11 @@ The `filter` function is responsible for retrieving projects from the database b
 The `notification` function manages the retrieval of collaboration requests based on user roles (Organizer , Admin ,crafter).
 
 ## Functionality Role-based Access
-* **Admin **
+**Admin**
 * **Crafter Join Requests**: Displays any join requests from crafters across all projects, irrespective of the organizer.
-* **Organizer ** 
+**Organizer** 
 * **Crafter Join Requests**: Shows join requests specifically for the organizer's projects, ensuring they only see requests relevant to their projects.
-* **Crafter ** :
+**Crafter**
 * ** Project Status**: Displays the status (accepted or rejected) of projects the crafter has requested to join.
 * **Tasks Information**: Provides details about tasks added by the organizer to the projects the crafter has joined.
 ## Response
