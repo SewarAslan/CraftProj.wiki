@@ -15,8 +15,7 @@ The `filter` function is responsible for retrieving projects from the database b
 - Example: `/projects/filter?skills=JavaScript,HTML&materials=Wood&size=Large&level=beginner`
 
 
-# notification (notification.js)
-## # Notification Handler (notification.js)
+# Notification Handler (notification.js)
 
 The `notification` function manages the retrieval of collaboration requests based on user roles, delivering customized responses accordingly.
 
