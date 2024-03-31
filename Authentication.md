@@ -23,11 +23,6 @@ The authentication routes include the following endpoints:
    - Calls the `logout` function from the auth controller to invalidate the user's token and log them out.
    - Requires authentication using JWT.
 
-## Middleware Used (middleware.js)
-The middleware includes the following functions:
-
-- **authenticateJWT**: Middleware function for authenticating JSON Web Tokens (JWT).
-- **generateAccessToken**: Function to generate access tokens for authenticated users.
 
 ## Auth Controller (auth.controller.js)
 The auth controller contains functions for handling user authentication, user signup, and user logout:
