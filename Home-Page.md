@@ -22,8 +22,7 @@
 - **POST /featuredproject**: Get details about featured projects.
 
 ## Events
-- **GET /showevents**: View upcoming events.
-
+- **GET /showevents**: View upcoming events. Allows users to see upcoming events and decide whether to join them.
 ## Comments
 - **POST /comment**: Comment on a project.
   - Requires authentication.
