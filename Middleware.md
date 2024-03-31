@@ -46,8 +46,3 @@ The validation schemas define the structure and constraints for user input valid
 - **updateProjectSchema**: Schema for validating project update request body.
 - **createEventSchema**: Schema for validating event creation request body.
 - **joineventSchema**: Schema for validating event join request body.
-
-## Conclusion
-The Authentication and Authorization System offers a secure way to manage user authentication and authorization within the project. Refer to this documentation for detailed usage instructions.
-
----
