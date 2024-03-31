@@ -1,5 +1,6 @@
 # **Admin**
 ## (admin.js)
+Contain Routes for each function
 ## (admin.controller.js)
 
 ### addCrafter:
