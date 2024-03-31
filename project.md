@@ -1,42 +1,29 @@
 ---
 
 # Project Management System Wiki
-* **# Project Routes Wiki**
+### * **Project.js**
 ## Routes Overview
 The project routes include the following endpoints:
 
 1. **POST /project**
-   - Add a new project.
-   - Requires authentication using JSON Web Tokens (JWT).
    - Calls the `addproject` function from the project controller.
 
 2. **DELETE /project**
-   - Delete a project.
-   - Requires authentication using JSON Web Tokens (JWT).
    - Calls the `deleteproject` function from the project controller.
 
 3. **PATCH /project**
-   - Update a project.
-   - Requires authentication using JSON Web Tokens (JWT).
    - Calls the `updateproject` function from the project controller.
 
 4. **GET /project**
-   - Retrieve projects.
-   - Requires authentication using JSON Web Tokens (JWT).
    - Calls the `getproject` function from the project controller.
 
 5. **PATCH /ProjStatus**
-   - Change the status of a project.
-   - Requires authentication using JSON Web Tokens (JWT).
    - Calls the `changeProjStatus` function from the project controller.
 
 ## Middleware Used
 The routes utilize the following middleware:
 
 - **authenticateJWT**: Middleware function for authenticating JSON Web Tokens (JWT). Imported from the `middleware.js` file.
-
-## Controller Functions
-The controller functions associated with each route handle the business logic and database operations related to projects.
 
 ## Conclusion
 The Project Routes Wiki provides an overview of the available endpoints for managing projects in the project management system. Refer to this documentation for detailed usage instructions.
@@ -83,9 +70,3 @@ The project management system utilizes the following libraries:
 
 ## Conclusion
 The Project Management System offers an efficient way to manage projects through a set of RESTful API endpoints.
----
----
-
-
-
----
