@@ -1,6 +1,4 @@
 
-## Overview
-Welcome to the **Community Crafters project**! This wiki serves as a comprehensive guide to understanding and contributing to our collaborative community project.
 
 ## Search
 - **POST /search**: Search for specific terms across our platform.
