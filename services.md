@@ -1,5 +1,6 @@
 # Project Filter(filter.js)
-The `filter` function is responsible for retrieving projects from the database based on specified filter criteria. These criteria include skills, materials, size, and level.
+The **`filter`** function is responsible for retrieving projects from the database based on specified filter criteria. These criteria include skills, materials, size, and level.
+
 - Constructs a SQL query dynamically based on provided filter parameters.
 - Filters projects based on skills and materials using `FIND_IN_SET` function.
 - Sorts projects by level in ascending or descending order.
@@ -17,7 +18,7 @@ The `filter` function is responsible for retrieving projects from the database b
 
 # Notification Handler (notification.js)
 
-The `notification` function manages the retrieval of collaboration requests based on user roles (Organizer , Admin ,crafter).
+The **`notification`** function manages the retrieval of collaboration requests based on user roles (Organizer , Admin ,crafter).
 
 ## Functionality Role-based Access
 ### **Admin**
@@ -30,7 +31,7 @@ The `notification` function manages the retrieval of collaboration requests base
 
 
 # Status Selection Handler (chooseStatus.js)
-The `chooseStatus` function manages the selection of collaboration request statuses, updating the database accordingly based on user roles and provided parameters.
+The _**`chooseStatus`**_ function manages the selection of collaboration request statuses, updating the database accordingly based on user roles and provided parameters.
 
 ## Functionality
 - Updates the status of collaboration requests in the database.
