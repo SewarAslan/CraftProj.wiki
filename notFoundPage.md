@@ -1,1 +1,1 @@
-The ##notfoundpage## function is typically used as middleware to catch any requests that do not match existing routes. It returns a JSON response with a message indicating that the requested page was not found.
+The `notfoundpage` function serves as middleware to intercept requests for routes that do not exist within an Express application. It responds with a JSON message conveying that the requested page could not be found.
