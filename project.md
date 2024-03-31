@@ -31,9 +31,9 @@ The project routes include the following endpoints:
 ## Middleware Used
 The routes utilize the following middleware:
 - **authenticateJWT**: Middleware function for authenticating JSON Web Tokens (JWT). Imported from the `middleware.js` file.
--  authentication : **admin** can manage any project  , **organizer** manege a project he organize it 
+-  authentication : **admin** can manage any project  , **organizer** manage a project he organize it 
 ## Project Controller Overview
-The project controller (`project.controller.js`) contains functions for managing projects, including adding, updating, deleting, and changing project statuses.
+The project controller (`project.controller.js`) contains functions for managing projects, including adding, updating, deleting, and changing project statuses, (`project.js`)  contain end point for each functionality
 
 ## Usage
 The project management system provides RESTful API endpoints for managing projects. Each endpoint requires authentication using JWT.
