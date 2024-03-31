@@ -16,4 +16,42 @@ The `filter` function is responsible for retrieving projects from the database b
 
 
 # notification (notification.js)
-## sk
+## # Notification Handler (notification.js)
+
+The `notification` function manages the retrieval of collaboration requests based on user roles, delivering customized responses accordingly.
+
+## Functionality
+- Retrieves collaboration requests based on user roles (organizer or others).
+- Constructs SQL queries dynamically to fetch pending collaboration requests.
+- Returns JSON responses containing the requested notifications or appropriate error messages.
+- Handles role verification and error handling to ensure proper functionality and response delivery.
+
+## Role-based Access
+- **Organizer**: Retrieves pending collaboration requests associated with projects managed by the organizer.
+- **Others**: Retrieves all pending collaboration requests.
+
+## Response
+- If there are pending collaboration requests, the function returns a JSON object containing the notifications.
+- If there are no pending requests, it returns a JSON object with a message indicating no pending requests.
+- If the user is unauthorized (e.g., a crafter), it returns a JSON object with an error message indicating lack of access.
+
+# Status Selection Handler (chooseStatus.js)
+
+The `chooseStatus` function manages the selection of collaboration request statuses, updating the database accordingly based on user roles and provided parameters.
+
+## Functionality
+- Updates the status of collaboration requests in the database.
+- Handles different status selections such as accept or reject.
+- Modifies project-related data in response to status changes, such as updating the number of members or project process flow.
+- Provides appropriate JSON responses indicating the success or failure of status updates.
+
+## Request Parameters
+- **user_email**: Email of the user associated with the collaboration request.
+- **project_title**: Title of the project related to the collaboration request.
+- **status**: Selected status for the collaboration request (e.g., accept, reject).
+
+## Role-based Access
+- **Crafter**: Unauthorized to access this functionality, receives a 401 status with an error message.
+- **Organizer and others**: Permitted to update collaboration request statuses.
+
+
