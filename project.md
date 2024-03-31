@@ -13,25 +13,25 @@ The project routes include the following endpoints:
    - Requires authentication.
 
 2. **DELETE /project**
-   - Calls the `deleteproject` function from the project controller to delete a project.
-   - Requires authentication.
+   - Calls the `deleteproject` function from the project controller to delete a project using ID project.
+
 
 3. **PATCH /project**
    - Calls the `updateproject` function from the project controller to update a project.
-   - Requires authentication.
+
 
 4. **GET /project**
    - Calls the `getproject` function from the project controller to retrieve project details.
-   - Requires authentication.
+
 
 5. **PATCH /ProjStatus**
    - Calls the `changeProjStatus` function from the project controller to change the status of a project.
-   - Requires authentication.
+
 
 ## Middleware Used
 The routes utilize the following middleware:
 - **authenticateJWT**: Middleware function for authenticating JSON Web Tokens (JWT). Imported from the `middleware.js` file.
-
+-  authentication : **admin** can manage any project  , **organizer** manege a project he organize it 
 ## Project Controller Overview
 The project controller (`project.controller.js`) contains functions for managing projects, including adding, updating, deleting, and changing project statuses.
 
