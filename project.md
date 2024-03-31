@@ -10,7 +10,7 @@ The project routes include the following endpoints:
 
 1. **POST /project**
    - Calls the `addproject` function from the project controller to add a new project.
-   - Requires authentication.
+
 
 2. **DELETE /project**
    - Calls the `deleteproject` function from the project controller to delete a project using ID project.
