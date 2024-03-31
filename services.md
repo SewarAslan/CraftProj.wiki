@@ -31,7 +31,7 @@ The **`notification`** function manages the retrieval of collaboration requests 
 
 
 # Status Selection Handler (chooseStatus.js)
-The _**`chooseStatus`**_ function manages the selection of collaboration request statuses, updating the database accordingly based on user roles and provided parameters.
+The **`chooseStatus`** function manages the selection of collaboration request statuses, updating the database accordingly based on user roles and provided parameters.
 
 ## Functionality
 - Updates the status of collaboration requests in the database.
@@ -50,7 +50,7 @@ The _**`chooseStatus`**_ function manages the selection of collaboration request
 
 # Password Reset Endpoint (password.js)
 
-The `password.js` file defines an Express route for resetting user passwords. It provides functionality to handle POST requests to reset a user's password based on their email address.
+The **`password.js`** file defines an Express route for resetting user passwords. It provides functionality to handle POST requests to reset a user's password based on their email address.
 
 ## Functionality
 - Parses JSON request bodies to extract email and new password.
@@ -68,7 +68,7 @@ The `password.js` file defines an Express route for resetting user passwords. It
 
 # Password Controller (passwordcontroller.js)
 
-The `passwordcontroller.js` file contains the `updateUserPasswordByEmail` function responsible for updating a user's password in the database.
+The **`passwordcontroller.js`** file contains the `updateUserPasswordByEmail` function responsible for updating a user's password in the database.
 
 ## Functionality
 - Updates the password for a user identified by their email address in the database.
@@ -82,7 +82,7 @@ The `passwordcontroller.js` file contains the `updateUserPasswordByEmail` functi
 
 # Email Sender Endpoint (email.js)
 
-The `email.js` file defines an Express application with endpoints for sending emails and comparing verification codes.
+The **`email.js`** file defines an Express application with endpoints for sending emails and comparing verification codes.
 
 ## Functionality
 
@@ -95,9 +95,6 @@ The `email.js` file defines an Express application with endpoints for sending em
 - **compare-codes Endpoint**: Handles POST requests to compare provided verification codes with the code sent via email.
   - Compares the provided code with the code stored in the server.
   - Returns a success message if the codes match, or a failure message if they do not.
-
-
-
 
 # Email Controller (emailcontroller.js)
 This controller provides functionalities for sending recovery codes via email and comparing them for verification purposes, enhancing the security and usability of the password recovery process.
