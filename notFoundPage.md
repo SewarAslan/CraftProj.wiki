@@ -1,0 +1,1 @@
+The ##notfoundpage## function is typically used as middleware to catch any requests that do not match existing routes. It returns a JSON response with a message indicating that the requested page was not found.
