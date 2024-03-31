@@ -27,10 +27,6 @@ The `notification` function manages the retrieval of collaboration requests base
 ### **Crafter**
 * **Project Status**: Displays the status (accepted or rejected) of projects the crafter has requested to join.
 * **Tasks Information**: Provides details about tasks added by the organizer to the projects the crafter has joined.
-## Response
-- If there are pending collaboration requests, the function returns a JSON object containing the notifications.
-- If there are no pending requests, it returns a JSON object with a message indicating no pending requests.
-- If the user is unauthorized (e.g., a crafter), it returns a JSON object with an error message indicating lack of access.
 
 
 # Status Selection Handler (chooseStatus.js)
