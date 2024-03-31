@@ -26,8 +26,8 @@ The `notification` function manages the retrieval of collaboration requests base
 - Handles role verification and error handling to ensure proper functionality and response delivery.
 
 ## Role-based Access
-- **Organizer**: Retrieves pending collaboration requests associated with projects managed by the organizer.
-- **Others**: Retrieves all pending collaboration requests.
+- **Organizer**: Retrieves pending collaboration requests** associated with projects managed by the organizer**.
+- **Admin**: Retrieves **all pending collaboration** requests .
 
 ## Response
 - If there are pending collaboration requests, the function returns a JSON object containing the notifications.
