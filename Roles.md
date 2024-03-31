@@ -19,6 +19,7 @@ Contain Routes for each function
 * Provides clear error messages for various conditions.
 
 ### `selectfeatured`:
+
 * Marks a project as featured based on completion status and admin authorization.
 * Retrieves project details and updates its rating in the database.
 * Ensures only admins can perform this action and handles errors appropriately.
