@@ -88,7 +88,4 @@ The `passwordcontroller.js` file contains the `updateUserPasswordByEmail` functi
 ## Database Interaction
 - Executes an SQL query to update the user's password in the `users` table of the database.
 
-## Error Handling
-- Logs errors encountered during the password update process.
-- Passes any encountered errors to the callback function.
 
