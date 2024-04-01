@@ -38,15 +38,13 @@ The **`chooseStatus`** function manages the selection of collaboration request s
 - Handles different status selections such as accept or reject.
 - Modifies project-related data in response to status changes, such as updating the number of members or project process flow.
 - Provides appropriate JSON responses indicating the success or failure of status updates.
-
+- **Crafter**: Unauthorized to access this functionality
+- **Organizer and Admin**: Permitted to update collaboration request statuses.
 ## Request Parameters
 - **user_email**: Email of the user associated with the collaboration request.
 - **project_title**: Title of the project related to the collaboration request.
 - **status**: Selected status for the collaboration request (e.g., accept, reject).
 
-## Role-based Access
-- **Crafter**: Unauthorized to access this functionality, receives a 401 status with an error message.
-- **Organizer and others**: Permitted to update collaboration request statuses.
 
 # Password Reset Endpoint (password.js)
 
