@@ -23,7 +23,7 @@ Welcome to the **Community Crafters project**! This wiki serves as a comprehensi
 - **GET /showevents**: View upcoming events. Allows users to see upcoming events and decide whether to join them.
 ## Comments
 - **POST /comment**: Comment on a project.
-  - allowed Roles = ['crafter', 'organizer', 'admin'];
+Allowed Roles: crafter, organizer, admin
 - **GET /showComments**: View comments for a project.
 
 ## Controller Functions
