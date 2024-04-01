@@ -13,7 +13,6 @@ Welcome to the **Community Crafters project**! This wiki serves as a comprehensi
 
 ## Projects
 - **GET /getItem**: Get details about a specific project item.
-  - Requires authentication.
 - **GET /finishedproject**: Get details about finished projects.
 
 ## Featured Projects
