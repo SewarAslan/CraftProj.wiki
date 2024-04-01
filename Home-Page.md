@@ -3,16 +3,13 @@ Welcome to the **Community Crafters project**! This wiki serves as a comprehensi
 
 ## Search
 - **POST /search**: Search for specific terms across our platform.
-  - Requires authentication.
 
 ## Chat with GPT
 - **POST /chatGPT**: Engage in a conversation with our AI-powered chatbot.
-  - Requires authentication.
 
 ## Jobs
 - **GET /jobs**: Explore available job opportunities.
 - **GET /job**: Get details about a specific job.
-  - Requires authentication.
 
 ## Projects
 - **GET /getItem**: Get details about a specific project item.
@@ -26,7 +23,7 @@ Welcome to the **Community Crafters project**! This wiki serves as a comprehensi
 - **GET /showevents**: View upcoming events. Allows users to see upcoming events and decide whether to join them.
 ## Comments
 - **POST /comment**: Comment on a project.
-  - Requires authentication.
+  - allowed Roles = ['crafter', 'organizer', 'admin'];
 - **GET /showComments**: View comments for a project.
 
 ## Controller Functions
