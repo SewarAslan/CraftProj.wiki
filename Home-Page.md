@@ -8,8 +8,8 @@ Welcome to the **Community Crafters project**! This wiki serves as a comprehensi
 - **POST /chatGPT**: Engage in a conversation with our AI-powered chatbot.
 
 ## Jobs
-- **GET /jobs**: Explore available job opportunities.
-- **GET /job**: Get details about a specific job.
+- **GET /jobs**: Explore available job opportunities Using LinkedIn.
+- **GET /job**: Get details about a specific job from LiknedIn.
 
 ## Projects
 - **GET /getItem**: Get details about a specific project item.
