@@ -122,9 +122,3 @@ This endpoint facilitates the storage and retrieval of job information, enhancin
   - Executes a SELECT query to fetch all job information from the `jobs` table.
   - Returns the fetched job information as a JSON response.
 
-
-## Dependencies
-
-- **express**: Framework for building web applications in Node.js.
-- **connection**: Connection to the database used to execute SQL queries.
-
