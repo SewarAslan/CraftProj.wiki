@@ -7,9 +7,7 @@ This Node.js module manages JSON Web Token (JWT) authentication .It ensures secu
   - Checks the database to confirm the token's validity and expiration status.
   - Grants access to protected resources if the JWT is valid and present in the database.
 
-- **Exports**:
-  - `authenticateJWT`: Middleware function for JWT authentication.
-  - `JWT_SECRET_KEY`: Secret key used for JWT verification.
+
 
 
 
