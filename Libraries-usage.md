@@ -1,3 +1,5 @@
+
+* **Node.js** : a server-side JavaScript runtime,
 * **express**: Web application framework for Node.js.
 
 * **bcrypt**: Securely hashes passwords for storage.
@@ -19,3 +21,5 @@
 * **request**: Simplified HTTP client for making HTTP requests.
 
 * **uuid**: Generates universally unique identifiers (UUIDs).
+
+
