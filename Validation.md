@@ -1,6 +1,6 @@
 
 ## Validation Schemas (`validation.js`)
-The validation schemas define the structure and constraints for user input validation using **Joi**:
+The validation schemas define the structure and constraints for user input validation using ( **Joi** ):
 
 - **loginSchema**: Schema for validating login request body.
 - **signupSchema**: Schema for validating signup request body.
