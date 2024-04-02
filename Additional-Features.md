@@ -1,1 +1,1 @@
-ee
+* Reset Password by connect with email 
