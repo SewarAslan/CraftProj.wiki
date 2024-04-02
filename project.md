@@ -34,13 +34,4 @@ The project routes include the following endpoints:
 The project controller (`project.controller.js`) contains functions for managing projects, including adding, updating, deleting, and changing project statuses, (`project.js`)  contain end point for each functionality
 
 
-## Libraries Used
-The project management system utilizes the following libraries:
-- Express.js: Web application framework for Node.js.
-- Multer: Middleware for handling file uploads.
-- MySQL: Node.js driver for MySQL databases.
-- Path: Module for working with file and directory paths.
-- Joi: Data validation library for JavaScript.
-
-
 ---
