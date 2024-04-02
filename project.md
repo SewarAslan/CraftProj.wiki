@@ -5,7 +5,7 @@
 Welcome to the Project Management System Wiki! This documentation provides an overview of the project management system built using Node.js and Express.js. The system facilitates various project management tasks such as adding, updating, and deleting projects, changing project statuses, and retrieving project details .
 
 ## Project Routes Overview
-The project routes include the following endpoints:
+The project routes  (`project.js`)  contain end point for each functionality:
 
 1. **POST /project**
    - Calls the `addproject` function from the project controller to add a new project.
@@ -31,7 +31,6 @@ The project routes include the following endpoints:
 - **authenticateJWT**: Middleware function for authenticating JSON Web Tokens (JWT). Imported from the `middleware.js` file.
 -  **authentication** : **admin** can manage any project  , **organizer** manage a project he organize it 
 ## Project Controller Overview
-The project controller (`project.controller.js`) contains functions for managing projects, including adding, updating, deleting, and changing project statuses, (`project.js`)  contain end point for each functionality
-
+The project controller (`project.controller.js`) contains functions for managing projects, including adding, updating, deleting, and changing project statuses.
 
 ---
