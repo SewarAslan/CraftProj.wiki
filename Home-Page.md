@@ -1,5 +1,5 @@
 
-Welcome to the **Community Crafters project**! This wiki serves as a comprehensive guide to understanding and contributing to our collaborative community project.
+Welcome to the Home Page of our **Community Crafters project**! 
 
 ## Search for an Item
 - **POST /search**: Search for specific item across multiple platform ex:Amazon.
