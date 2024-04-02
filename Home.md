@@ -1,2 +1,2 @@
 
-Welcome to the **Community Crafters Project**—an innovative platform designed to bring together like-minded crafters to collaborate on projects, share materials, and exchange valuable information. Our goal is to empower crafters to create high-performance projects at lower costs through effective collaboration and resource sharing.
+Welcome to the **Community Crafters Project** an innovative platform designed to bring together like-minded crafters to collaborate on projects, share materials, and exchange valuable information. Our goal is to empower crafters to create high-performance projects at lower costs through effective collaboration and resource sharing.
