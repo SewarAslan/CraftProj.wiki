@@ -38,17 +38,3 @@ The Collaborative Chat API is designed to facilitate real-time messaging within 
 - **fetchMsgs**: Retrieves messages from the group chat based on the project name. Checks user roles and project ownership.
 - **clearChat**: Clears all messages from the group chat of the specified project. Validates user authorization as the project organizer.
 
-### Technologies Used
-
-- Node.js
-- Express.js
-- JWT for authentication
-- MySQL for database operations
-
-### Usage
-
-The API endpoints can be integrated into collaborative project management systems to enable communication among project members.
-
-### Note
-
-This API is designed for internal use within collaborative projects and should be properly secured and authenticated before deployment to production environments.
