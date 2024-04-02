@@ -3,5 +3,5 @@
 * Create Event for projects `(admin/createvent)`
 * Deactivate users accounts `(admin/status)`
 *  external API will be Description in another page.
-* User Privacy and Data Security using **JWT ** library
-* Error Handling and Logging using **Joi ** library
+* User Privacy and Data Security using **JWT** library
+* Error Handling and Logging using **Joi** library
