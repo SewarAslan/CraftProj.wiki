@@ -84,7 +84,7 @@ The **`email.js`** file defines an Express application with endpoints for sendin
 
 ## Functionality
 
-- **send-email Endpoint**: Handles POST requests to send emails containing password recovery codes to the specified email address.
+- **send-email Endpoint**: Handles POST requests to send emails containing password recovery codes to the specified email address using **Mailer **library.
   - Utilizes the `sendMail` function from `emailcontroller.js` to send the email.
   - Generates a random code using the `generateRandomString` function.
   - Sends an email containing the generated code to the provided email address.
