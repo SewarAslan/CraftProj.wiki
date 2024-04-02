@@ -1,8 +1,8 @@
 
 Welcome to the **Community Crafters project**! This wiki serves as a comprehensive guide to understanding and contributing to our collaborative community project.
 
-## Search
-- **POST /search**: Search for specific terms across our platform.
+## Search for an Item
+- **POST /search**: Search for specific item across multiple platform ex:Amazon.
 
 ## Chat with GPT
 - **POST /chatGPT**: Engage in a conversation with our AI-powered chatbot.
