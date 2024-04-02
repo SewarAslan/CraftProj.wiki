@@ -3,7 +3,7 @@
 # Authentication and Authorization System Wiki
 
 
-Welcome to the Authentication and Authorization System Wiki! This documentation provides an overview of the authentication and authorization system implemented in the project. The system handles user authentication, user signup, and user logout functionalities using JSON Web Tokens (JWT).
+This documentation provides an overview of the authentication and authorization system implemented in the project. The system handles user authentication, user signup, and user logout functionalities using JSON Web Tokens (JWT).
 
 ## Authentication Routes (auth.js)
 
