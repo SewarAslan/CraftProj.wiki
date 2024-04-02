@@ -2,7 +2,6 @@
 
 # Project Management System Wiki
 
-## Introduction
 Welcome to the Project Management System Wiki! This documentation provides an overview of the project management system built using Node.js and Express.js. The system facilitates various project management tasks such as adding, updating, and deleting projects, changing project statuses, and retrieving project details .
 
 ## Project Routes Overview
