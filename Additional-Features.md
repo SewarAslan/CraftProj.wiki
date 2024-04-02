@@ -1,3 +1,3 @@
-* Reset Password by connect with email 
-* logout from my account
-* Create Event for projects
+* Reset Password by connect with email `(password/reset-password)`
+* logout from my account `(auth/logut)`
+* Create Event for projects `(admin/createvent)`
